@@ -1,0 +1,6 @@
+apiVersion: v2
+name: wordpress-tm-example
+description: A Helm chart for WordPress for the purposes of Threat Modeling against a constant system.
+type: application
+version: 0.1.0
+appVersion: "6.0"
